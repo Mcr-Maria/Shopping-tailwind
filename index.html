@@ -1,0 +1,205 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Shopping</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    colors: {
+                amarelo: '#E6C744',
+                cinza: '#C2C8DA',
+            
+                    }
+                }
+            }
+        }
+    </script>
+</head>
+
+<body>
+    <header class="flex items-center justify-between pt-4 px-4 md:pt-[35px] md:px-[60px] xl:px-[120px]">
+        <img src="images/logo.png" alt="Fashion">
+        
+        <nav class="hidden lg:flex items-center font-bold lg:gap-[35px] xl:gap-[65px]">
+            <a href="">CATALOGUE</a>
+            <a href="">FASHION</a>
+            <a href="">FAVOURITE</a>
+            <a href="">LIFESTYLE</a>
+            <a href="" class="leading-[62px] bg-black text-white px-[22px] rounded block hover:bg-amarelo hover:text-black duration-200ms">SIGN UP</a>
+        </nav>
+        <div class="w-[50px] h-[50px] bg-black rounded-full fixed right-4 bottom-8 flex justify-center items-center lg:hidden">
+            <box-icon  class="menu-icone" name='menu'></box-icon>
+        </div>
+        
+    </header>
+    <main>
+        <!-- BANNER -->
+        <section id="banner" class="px-4 lg:px-[60px] xl:px-[120px] pt-4 lg:pt-[30px] xl:pt-[50px]">
+            <a href="">
+                <img src="images/banner.png" alt="banner">
+            </a>
+        </section>
+
+        <!-- MARCAS -->
+        <section id="marcas" class="bg-amarelo mt-4 lg:mt-[30px] xl:mt-[60px] px-4 lg:px-[60px] xl:px-[120px] py-4 lg:py-[26px] xl:py-[40px] overflow-x-auto">
+            <div class="*:mix-blend-multiply *:max-h-[40px] lg:*:max-h-none flex gap-[30px] items-center lg:grid lg:grid-cols-6 xl:gap-[60px]">
+                <img src="images/marca-1.png" alt="H & M">
+                <img src="images/marca-2.png" alt="Obey">
+                <img src="images/marca-3.png" alt="Shopify">
+                <img src="images/marca-4.png" alt="Lacoste">
+                <img src="images/marca-5.png" alt="Levi's">
+                <img src="images/marca-6.png" alt="Amazon">
+            </div>
+        </section>
+
+        <!-- NOVIDADES -->
+        <section id="novidades" class="bg-white my-[69px] pt-4 ml-[104px] justify-center">
+            <h2 class="font-bold text-[28px] mb-[26px]">NEW ARRIVALS</h2>
+            <div class="scrolavel">
+                <div class="flex justify-between gap-[36px] w-full pr-[36px]">
+                    <div class="">
+                        <img src="images/novidade-1.png" alt="Hoodies & Sweetshirt">
+                        <div class="flex justify-between justify-items-center">
+                            <div >
+                                <h5 class="">Hoodies & Sweetshirt</h5>
+                                <h6>Explore Now!</h6>
+                            </div>
+                            <img src="images/flecha.png">
+                        </div>
+                    </div>
+                    <div class="item">
+                        <img src="images/novidade-2.png" alt="Coats & Parkas">
+                        <div class="flex justify-between justify-items-center">
+                            <div>
+                                <h5>Coats & Parkas</h5>
+                                <h6>Explore Now!</h6>
+                            </div>
+                            <img src="images/flecha.png">
+                        </div>
+                    </div>
+                    <div class="item">
+                        <img src="images/novidade-3.png" alt="Tees & T-Shirt">
+                        <div class="flex justify-between justify-items-center">
+                            <div>
+                                <h5>Tees & T-Shirt</h5>
+                                <h6>Explore Now!</h6>
+                            </div>
+                            <img src="images/flecha.png">
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- PROMOÇÃO -->
+        <section id="promocao">
+            <a href="">
+                <img src="images/banner-promocao.png" />
+            </a>
+        </section>
+
+        <!-- DESTAQUES -->
+        <section id="novidades" class="bg-white my-[69px] pt-4 ml-[104px] justify-center ">
+            <h2 class="font-bold text-[28px] mb-[26px]">Young's Favourite</h2>
+            <div class="scrolavel">
+                <div class="flex justify-between gap-[36px] w-full pr-[36px]">
+                    <div class="item">
+                        <img src="images/favorito-1.png" alt="Trending on instagram">
+                        <div class="flex justify-between justify-items-center">
+                            <div class="">
+                                <h5>Trending on instagram</h5>
+                                <h6>Explore Now!</h6>
+                            </div>
+                            <img src="images/flecha.png">
+                        </div>
+                    </div>
+                    <div class="item">
+                        <img src="images/favorito-2.png" alt="All Under $40">
+                        <div class="flex justify-between justify-items-center">
+                            <div>
+                                <h5 class="font-bold pt-[16px]">All Under $40</h5>
+                                <h6>Explore Now!</h6>
+                            </div>
+                            <img src="images/flecha.png">
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- APLICATIVO -->
+        <section id="aplicativo">
+            <div class="conteudo">
+                <h2>
+                    DOWNLOAD APP & <br>
+                    GET THE VOUCHER!
+                </h2>
+                <p>Get 30% off for first transaction using <br>Rondovision mobile app for now.</p>
+                <div class="lojas">
+                    <img src="images/app-store.png" alt="App Store" />
+                    <img src="images/google-play.png" alt="Google Play" />
+                </div>
+            </div>
+            <div class="imagem">
+                <img src="images/aplicativo.png" alt="Aplicativo" />
+            </div>
+        </section>
+
+        <!-- EMAILS -->
+        <section id="emails">
+            <h2>JOIN SHOPPING COMMUNITY TO <br> GET MONTHLY PROMO</h2>
+            <p>Type your email down below and be young wild generation</p>
+            <form>
+                <input type="text" placeholder="Add your email here" required>
+                <button>SEND</button>
+            </form>
+        </section>
+    </main>
+    <footer>
+        <nav>
+            <div>
+                <h6>Company</h6>
+                <ul>
+                    <li><a href="">About</a></li>
+                    <li><a href="">Contact us</a></li>
+                    <li><a href="">Support</a></li>
+                    <li><a href="">Careers</a></li>
+                </ul>
+            </div>
+            <div>
+                <h6>Quick Link</h6>
+                <ul>
+                    <li><a href="">Share Location</a></li>
+                    <li><a href="">Orders Tracking</a></li>
+                    <li><a href="">Size Guide</a></li>
+                    <li><a href="">FAQs</a></li>
+                </ul>
+            </div>
+            <div>
+                <h6>Legal</h6>
+                <ul>
+                    <li><a href="">Terms & conditions</a></li>
+                    <li><a href="">Privacy Policy</a></li>
+                </ul>
+            </div>
+        </nav>
+        <div class="conteudo">
+            <h2>FASHION</h2>
+            <p>Complete your style with awesome clothes from us.</p>
+            <div>
+                <a href=""><box-icon type='logo' name='facebook'></box-icon></a>
+                <a href=""><box-icon type='logo' name='instagram'></box-icon></a>
+                <a href=""><box-icon type='logo' name='twitter'></box-icon></a>
+                <a href=""><box-icon type='logo' name='linkedin'></box-icon></a>
+            </div>
+        </div>
+    </footer>
+    <script src="https://unpkg.com/boxicons@2.1.4/dist/boxicons.js"></script>
+</body>
+
+</html>
